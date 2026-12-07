@@ -1,0 +1,17 @@
+schema_version = "1.0.0"
+
+id = "basic_rigging_tools"
+version = "1.0.0"
+name = "Basic Rigging Tools"
+tagline = "Modular rig chain builder, auto IK pole-vector setup, spline shapes, and space-matching tools"
+maintainer = "Pablo Tamariz"
+type = "add-on"
+
+website = "https://github.com/PabloTamarizCajas/Blender_Basic_Rigging_Tools"
+tags = ["Rigging", "Animation"]
+
+blender_version_min = "4.2.0"
+
+license = [
+    "SPDX:GPL-3.0-or-later",
+]
